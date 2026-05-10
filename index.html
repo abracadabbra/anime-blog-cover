@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>梦境笔记 - Dream Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sakura-canvas"></canvas>
+  <canvas id="sparkle-canvas"></canvas>
+
+  <div class="floating-elements">
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+    <div class="lantern lantern-1"></div>
+    <div class="lantern lantern-2"></div>
+    <div class="lantern lantern-3"></div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">梦境笔记</a>
+      <ul class="nav-links">
+        <li><a href="#" class="nav-link active">首页</a></li>
+        <li><a href="#posts" class="nav-link">文章</a></li>
+        <li><a href="#" class="nav-link">画廊</a></li>
+        <li><a href="#" class="nav-link">关于</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1 class="hero-title" id="hero-title"></h1>
+      <p class="hero-subtitle" id="hero-subtitle">记录每一个二次元的瞬间</p>
+      <a href="#posts" class="hero-cta">开始探索</a>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <section class="posts-section" id="posts">
+    <h2 class="section-title">最新文章</h2>
+    <div class="posts-grid">
+      <article class="post-card">
+        <div class="post-thumb" style="background: linear-gradient(135deg, #ff9a9e, #fad0c4);"></div>
+        <div class="post-body">
+          <div class="post-tags"><span class="tag">日常</span><span class="tag">动漫</span></div>
+          <h3 class="post-title">春日樱花祭的记忆</h3>
+          <p class="post-date">2026年5月8日</p>
+          <p class="post-desc">在那个被樱花染成粉色的季节，我遇见了最美的二次元风景。每一片花瓣都承载着一段珍贵的回忆。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <div class="post-thumb" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);"></div>
+        <div class="post-body">
+          <div class="post-tags"><span class="tag">插画</span><span class="tag">教程</span></div>
+          <h3 class="post-title">赛璐珞上色技法分享</h3>
+          <p class="post-date">2026年5月5日</p>
+          <p class="post-desc">探索传统赛璐珞风格的数字上色方法，让你的插画作品拥有经典动画的独特质感。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <div class="post-thumb" style="background: linear-gradient(135deg, #667eea, #764ba2);"></div>
+        <div class="post-body">
+          <div class="post-tags"><span class="tag">故事</span></div>
+          <h3 class="post-title">星之所在 - 第一章</h3>
+          <p class="post-date">2026年5月1日</p>
+          <p class="post-desc">在一个被遗忘的小镇上，少女发现了通往星空的秘密通道。一段关于勇气与友情的冒险就此展开。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <div class="post-thumb" style="background: linear-gradient(135deg, #f093fb, #f5576c);"></div>
+        <div class="post-body">
+          <div class="post-tags"><span class="tag">动漫</span><span class="tag">评测</span></div>
+          <h3 class="post-title">四月新番推荐TOP5</h3>
+          <p class="post-date">2026年4月28日</p>
+          <p class="post-desc">本季最值得追的五部新番动画，从热血战斗到温馨日常，总有一部适合你。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <div class="post-thumb" style="background: linear-gradient(135deg, #4facfe, #00f2fe);"></div>
+        <div class="post-body">
+          <div class="post-tags"><span class="tag">日常</span><span class="tag">Vlog</span></div>
+          <h3 class="post-title">秋叶原圣地巡礼指南</h3>
+          <p class="post-date">2026年4月22日</p>
+          <p class="post-desc">带你探访秋叶原最值得打卡的动漫圣地，从女仆咖啡厅到手办天堂一网打尽。</p>
+        </div>
+      </article>
+      <article class="post-card">
+        <div class="post-thumb" style="background: linear-gradient(135deg, #43e97b, #38f9d7);"></div>
+        <div class="post-body">
+          <div class="post-tags"><span class="tag">插画</span><span class="tag">作品</span></div>
+          <h3 class="post-title">原创角色设计合集</h3>
+          <p class="post-date">2026年4月18日</p>
+          <p class="post-desc">展示近期创作的一系列原创角色设计，每个角色都有属于自己的故事与灵魂。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p class="footer-logo">梦境笔记</p>
+      <p class="footer-text">记录每一个二次元的瞬间 &copy; 2026</p>
+      <div class="footer-links">
+        <a href="#">Twitter</a>
+        <a href="#">Pixiv</a>
+        <a href="#">Bilibili</a>
+        <a href="#">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
